@@ -25,3 +25,18 @@
 
 * `mentor_id` references `users`
 * index on `mentor_id`
+
+## Course_Requests
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, indexed, primary key |
+| `course_id`  | integer   | not null, foreign key          |
+| `start_time` | datetime  | not null                       |
+| `end_time`   | datetime  | not null                       |
+| `mentee_id`  | integer   | not null, foreign key          |
+| `status`     | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `mente_id` references `users`
+* `course_id` references `courses`
