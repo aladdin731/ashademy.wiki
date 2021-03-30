@@ -38,5 +38,18 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* `mente_id` references `users`
+* `mentee_id` references `users`
+* `course_id` references `courses`
+
+## Reviews
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, indexed, primary key |
+| `reviewer_id` | integer   | not null, foreign key          |
+| `course_id`   | integer   | not null, foreign key          |
+| `body`        | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* `reviewer_id` references `users`
 * `course_id` references `courses`
