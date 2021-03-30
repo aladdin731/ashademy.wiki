@@ -8,10 +8,9 @@
 | `session_token`   | string    | not null, unique               |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-
-index on `username, unique: true`
-index on `email, unique: true`
-index on `session_token, unique: true`
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## Courses
 | column name   | data type | details                        |
@@ -24,5 +23,5 @@ index on `session_token, unique: true`
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-`mentor_id` references `users`
-index on `mentor_id`
+* `mentor_id` references `users`
+* index on `mentor_id`
