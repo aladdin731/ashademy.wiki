@@ -37,7 +37,7 @@
 * `mentee_id` references `users`
 * `course_id` references `courses`
 
-## Review
+## Reviews
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `reviewer_id` | integer   | not null, foreign key         |
@@ -64,4 +64,3 @@
 
 
 
-![](file:///Users/linyuan/Desktop/Screen%20Shot%202021-03-29%20at%2010.02.42%20PM.png)
