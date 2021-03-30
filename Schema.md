@@ -23,7 +23,7 @@
 * `mentor_id` references `users`
 * index on `mentor_id`
 
-## Course_Requests
+## Requests
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `course_id`  | integer   | not null, foreign key          |
