@@ -41,13 +41,14 @@
 * `mentee_id` references `users`
 * `course_id` references `courses`
 
-## Reviews
+## Comments
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
-| `reviewer_id` | integer   | not null, foreign key          |
+| `commenter_id` | integer   | not null, foreign key         |
 | `course_id`   | integer   | not null, foreign key          |
 | `body`        | text      | not null                       |
+| `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
