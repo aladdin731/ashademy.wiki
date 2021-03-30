@@ -1,9 +1,7 @@
 ## Users
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, indexed, primary key |
 | `username`        | string    | not null, unique               |
-| `email`           | string    | not null, unique               |
 | `password_digest` | string    | not null                       |
 | `session_token`   | string    | not null, unique               |
 | `created_at`      | datetime  | not null                       |
@@ -15,7 +13,6 @@
 ## Courses
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, indexed, primary key |
 | `course_name` | string    | not null                       |
 | `tech`        | string    | not null                       |
 | `description` | text      |                                |
@@ -29,7 +26,6 @@
 ## Course_Requests
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, indexed, primary key |
 | `course_id`  | integer   | not null, foreign key          |
 | `start_time` | datetime  | not null                       |
 | `end_time`   | datetime  | not null                       |
@@ -41,11 +37,10 @@
 * `mentee_id` references `users`
 * `course_id` references `courses`
 
-## Comments
+## Review
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, indexed, primary key |
-| `commenter_id` | integer   | not null, foreign key         |
+| `reviewer_id` | integer   | not null, foreign key         |
 | `course_id`   | integer   | not null, foreign key          |
 | `body`        | text      | not null                       |
 | `rating`      | integer   | not null                       |
@@ -54,3 +49,15 @@
 
 * `reviewer_id` references `users`
 * `course_id` references `courses`
+
+## Conversations
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `mentee_id`  | integer   | not null, foreign key          |
+| `mentor_id`  | integer   | not null, foreign key          |
+| `body`       | text      | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `mentee_id` references `users`
+* `mentor_id` references `users`
