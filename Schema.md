@@ -55,7 +55,7 @@
 |--------------|-----------|--------------------------------|
 | `mentee_id`  | integer   | not null, foreign key          |
 | `mentor_id`  | integer   | not null, foreign key          |
-| `body`       | text      | not null                       |
+| `content`       | text      | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
