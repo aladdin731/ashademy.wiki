@@ -1,2 +1,17 @@
-- `\`
+- `/`
   - `Slash`
+- `/login`
+  - `SessionForm`
+- `/signup`
+  - `UserForm`
+  - `SessionForm`
+- `/courses`
+  - `CourseIndex`
+- `/course/new`
+  - `CourseForm`
+- `/course/:courseId`
+  - `CourseShow`
+- `/course/:courseId/edit`
+  - `CourseForm`
+- `/request/new`
+  - `requestForm`
