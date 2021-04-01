@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `username`        | string    | not null, unique               |
@@ -10,7 +10,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Courses
+## `courses`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `course_name` | string    | not null                       |
@@ -23,7 +23,7 @@
 * `mentor_id` references `users`
 * index on `mentor_id`
 
-## Requests
+## `requests`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `course_id`  | integer   | not null, foreign key          |
@@ -37,7 +37,7 @@
 * `mentee_id` references `users`
 * `course_id` references `courses`
 
-## Reviews
+## `reviews`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `reviewer_id` | integer   | not null, foreign key         |
@@ -50,7 +50,7 @@
 * `reviewer_id` references `users`
 * `course_id` references `courses`
 
-## Conversations
+## `conversations`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `mentee_id`  | integer   | not null, foreign key          |
