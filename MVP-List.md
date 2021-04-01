@@ -2,7 +2,7 @@ AShademy, a Couchsurfing clone, is an application for who is already or wants to
 
 1. Hosting on Heroku (04/05/2021 1 day)
 2. User Authentication  (04/06/2021 1 day)
-  - Users can sign up, sign in and log out
+* Users can sign up, sign in and log out
   - Users can use a demo login to try the site
   - Users can't use certain features without logging in(creating courses & reviews & requests)
 3. Courses (04/06/2021 1 day)
