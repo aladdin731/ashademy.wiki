@@ -15,6 +15,6 @@ AShademy, a Couchsurfing clone, is an application for who is already or wants to
   - logged in users can make review the courses that he/she took
 - 6. Course Search   (04/12/2021 1 day)
   - Users can search for some courses 
-7. Production README (04/016/2021 1 day)
-8. Conversations 
+* 7. Production README (04/016/2021 1 day)
+* 8. Conversations 
 
