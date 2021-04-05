@@ -3,7 +3,9 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information 
+* `GET /api/users` - index
+* `POST /api/users/:id` -show 
+* `PATCH /api/users/:id/edit` -edit
 * `POST /api/users` -sign up
 
 ### `session`
@@ -17,7 +19,6 @@
 * `PATCH /api/course/:id` - update a course 
 * `DELETE /api/course/:id` - remove a course 
 
-### `requests`
-* `GET /api/requests/:id` - a request show page
-* `POST /api/requests` - a request show page
-* `DELETE /api/requests/:id` - remove a request 
+
+
+
