@@ -56,6 +56,6 @@
     login: ["Incorrect username/password combination"],
     courseForm: ["Course body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUser: {id: 1, username: "Lin Yuan", image_url: null} }
 }
 ```
