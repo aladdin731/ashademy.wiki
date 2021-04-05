@@ -4,7 +4,6 @@
   - `SessionForm`
 - `/signup`
   - `UserForm`
-  - `SessionForm`
 - `/courses`
   - `CourseIndex`
 - `/course/new`
@@ -15,3 +14,13 @@
   - `CourseForm`
 - `/request/new`
   - `requestForm`
+- `/user/:id`
+  - `userShow`
+- `/user/:id/edit`
+  - `userForm`
+- `/inbox`
+  - `inbox`
+- `/inbox/conversations`
+  - conversationIndex
+- `/inbox/conversations/:id`
+  - conversationShow
