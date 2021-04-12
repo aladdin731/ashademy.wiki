@@ -16,8 +16,17 @@
 * `GET /api/courses` - courses index 
 * `GET /api/course/:id` - course show page
 * `POST /api/courses` - create a course 
-* `PATCH /api/course/:id` - update a course 
 * `DELETE /api/course/:id` - remove a course 
+
+### `requests`
+* `GET /api/requests/:id` - show 
+* `POST /api/requests` - create a request 
+* `PATCH /api/requests/:id/edit` -edit
+
+### `reviews`
+* `GET /api/reviews/:id` - show 
+* `POST /api/reviews` - create a review 
+
 
 
 
