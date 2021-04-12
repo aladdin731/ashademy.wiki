@@ -1,26 +1,18 @@
 - `/`
   - `Slash`
-- `/login`
-  - `SessionForm`
-- `/signup`
-  - `UserForm`
+
 - `/courses`
   - `CourseIndex`
-- `/course/new`
-  - `CourseForm`
+
 - `/course/:courseId`
   - `CourseShow`
-- `/course/:courseId/edit`
-  - `CourseForm`
+
 - `/request/new`
   - `requestForm`
-- `/user/:id`
-  - `userShow`
-- `/user/:id/edit`
-  - `userForm`
-- `/inbox`
-  - `inbox`
-- `/inbox/conversations`
-  - conversationIndex
-- `/inbox/conversations/:id`
-  - conversationShow
+
+- `/dashboard`
+  - `dashboard`
+
+- `/searchResults`
+  - `searchResults`
+
