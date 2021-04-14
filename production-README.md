@@ -3,8 +3,8 @@ Ashademy is a website that connects software engineers from around the world. It
 https://ashademy.herokuapp.com/#/
 
 ## Technology
-Backend: Ruby on rails
-Frontend: React, Redux
+* Backend: Ruby on rails
+* Frontend: React, Redux
 
 ## Features
 1. Be mentor to add course
